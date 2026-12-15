@@ -35,6 +35,7 @@ It reflects my commitment to continuous learning and professional development, w
 | `badges/` | Digital badges and technical accreditations |
 | `courses/` | Course completion certificates |
 | `academic/` | Academic credentials and qualifications |
+| `languages/` | Languages credentials and qualifications |
 
 ## Certifications and Credentials
 
