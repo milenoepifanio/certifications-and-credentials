@@ -1,4 +1,4 @@
-# 4.1 - Customer-Managed Keys
+# 3.5 - Customer-Managed Keys
 
 ## 1. Customer-Managed Keys Overview
 

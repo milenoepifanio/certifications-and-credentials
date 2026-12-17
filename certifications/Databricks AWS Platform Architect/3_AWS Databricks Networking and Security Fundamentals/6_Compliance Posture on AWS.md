@@ -1,4 +1,4 @@
-# 4.2 - Compliance Posture on AWS
+# 3.6 - Compliance Posture on AWS
 
 ## 1. Compliance Posture Overview
 
